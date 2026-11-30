@@ -1,0 +1,45 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "运行 week5 题目",
+      "type": "process",
+      "command": "/bin/bash",
+      "args": [
+        "${workspaceFolder}/run.sh",
+        "${input:exercise}"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [
+        "$gcc"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "id": "exercise",
+      "type": "pickString",
+      "description": "选择运行题目",
+      "options": [
+        "01_derived_constructor",
+        "02_implicit_base_constructor",
+        "03_parameterized_base",
+        "04_multiple_inheritance_order",
+        "05_member_initialization_order",
+        "06_virtual_base",
+        "07_access_control",
+        "7-5_shape",
+        "7-11_dispatch",
+        "7-15_cast"
+      ]
+    }
+  ]
+}
